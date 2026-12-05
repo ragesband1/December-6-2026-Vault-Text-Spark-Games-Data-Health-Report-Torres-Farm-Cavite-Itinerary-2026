@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vault Marks, Text Spark Games, Data Science For Health Report & Torres Farm Cavite Itinerary 2026</title>
+<style>
+:root{--bg:#07070f;--card:#0f1020;--neon:#0ff;--pink:#f0f;--txt:#e8e8ff;--glow:0 0 12px var(--neon),0 0 28px var(--neon)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(circle at 50% 0%,#1a1040 0%,var(--bg) 60%);color:var(--txt);font-family:system-ui,Segoe UI,sans-serif;min-height:100vh;padding:16px;perspective:1200px;overflow-x:hidden}
+#stars{position:fixed;inset:0;z-index:-1;width:100%;height:100%}
+header{text-align:center;margin-bottom:20px}
+h1{font-size:clamp(1.2rem,3.5vw,2rem);color:var(--neon);text-shadow:var(--glow);margin-bottom:14px}
+.nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.neon-btn{padding:12px 18px;border:2px solid var(--neon);background:transparent;color:var(--neon);border-radius:10px;cursor:pointer;font-weight:700;transition:all 2s ease;font-size:.9rem}
+.neon-btn:hover,.neon-btn.active{color:#fff;border-color:var(--pink);box-shadow:0 0 14px var(--pink),0 0 40px var(--pink),inset 0 0 12px var(--pink);text-shadow:0 0 10px var(--pink)}
+.controls{display:flex;justify-content:center;gap:10px;margin:16px 0}
+.controls .neon-btn{font-size:.8rem;padding:8px 14px}
+.grid{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.card{flex:1 1 230px;max-width:280px;min-height:110px;background:var(--card);border:1px solid #2a2a55;border-radius:14px;padding:16px;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;transition:transform .6s ease,box-shadow 2s ease,border-color 2s ease;transform-style:preserve-3d;position:relative}
+.card:hover{transform:rotateX(6deg) rotateY(-6deg) translateZ(20px);border-color:var(--neon);box-shadow:var(--glow)}
+.card .num{color:var(--pink);font-weight:700;font-size:.8rem}
+.card .title{font-size:1rem;font-weight:600;margin:6px 0}
+.card .hint{font-size:.72rem;opacity:.6}
+.card.playing{animation:pulse 1s ease infinite}
+@keyframes pulse{50%{box-shadow:0 0 30px var(--pink)}}
+#viewer{margin:24px auto;max-width:1100px;display:none;border:2px solid var(--neon);border-radius:14px;overflow:hidden;box-shadow:var(--glow)}
+#viewer .bar{display:flex;justify-content:space-between;align-items:center;background:var(--card);padding:10px 14px;gap:10px;flex-wrap:wrap}
+#viewer iframe{width:100%;height:70vh;border:0;background:#fff}
+#viewer a{color:var(--neon);font-size:.85rem}
+#close{background:none;border:1px solid var(--pink);color:var(--pink);border-radius:8px;padding:6px 12px;cursor:pointer}
+.table-wrap{max-width:900px;margin:30px auto;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.85rem}
+th,td{border:1px solid #2a2a55;padding:8px;text-align:left}
+th{color:var(--neon)}
+tr:hover td{background:#16163a;color:var(--neon)}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+
+<header>
+  <h1>Vault Marks, Text Spark Games, Data Science For Health Report &amp; Torres Farm Cavite Itinerary 2026</h1>
+  <div class="nav">
+    <button class="neon-btn" data-cat="all">Lahat</button>
+    <button class="neon-btn" data-cat="vault">Vault Marks</button>
+    <button class="neon-btn" data-cat="spark">Text Spark Games</button>
+    <button class="neon-btn" data-cat="data">Data Science For Health Report</button>
+    <button class="neon-btn" data-cat="torres">Torres Farm Cavite Itinerary 2026</button>
+  </div>
+  <div class="controls">
+    <button class="neon-btn" id="musicBtn">🎵 Music: Off</button>
+    <button class="neon-btn" id="voiceBtn">🗣️ Voice: On</button>
+  </div>
+</header>
+
+<div class="grid" id="grid"></div>
+
+<section id="viewer">
+  <div class="bar">
+    <span id="vTitle"></span>
+    <span><a id="vOpen" target="_blank" rel="noopener">Buksan sa bagong tab ↗</a>
+    <button id="close">Isara ✕</button></span>
+  </div>
+  <iframe id="frame" title="viewer"></iframe>
+</section>
+
+<section class="table-wrap">
+  <table>
+    <thead><tr><th>#</th><th>Pangalan</th><th>Kategorya</th></tr></thead>
+    <tbody id="tbody"></tbody>
+  </table>
+</section>
+
+<script>
+const LINKS = [
+ ["CyberVault VR AI Matrix Suite","vault","https://ragesband1.github.io/December-5-2026-CyberVault-VR-AI-Matrix-Suite-But-It-s-Terrifying-Errros-Think-Human-Not-AI/"],
+ ["Cubism Number Coloring","spark","https://ragesband1.github.io/December-5-2026-Cubism-Number-Coloring/"],
+ ["Storyverse Sound & Spark","spark","http://storyverse-sound-and-spark.lovable.app/"],
+ ["CUBISM 500 Color Before Time Runs Out","spark","https://ragesband1.github.io/December-5-2026-CUBISM-500-Color-Before-Time-Runs-Out-By-Chat-Z-AI-/"],
+ ["Secure Notes Vault","vault","https://ragesband1.github.io/December-5-2026-Secure-Notes-Vault-Claude/"],
+ ["Raccoon City VR Typing Survival","spark","https://ragesband1.github.io/December-5-2026-RACCOON-CITY-VR-TYPING-SURVIVAL/"],
+ ["Neon Chat VR Password Vault","vault","https://ragesband1.github.io/December-5-2026-NEON-CHAT-VR-Password-Protected-Chat-Delete-History-And-Link-Publisher/"],
+ ["Update Expert AI Game","spark","https://ragesband1.github.io/December-5-2026-UPDATE-EXPERT-AI---GAME-WITH-TEXT/"],
+ ["Weight 30-100 Sweets VR Vault","vault","https://ragesband1.github.io/December-5-2026-WEIGHT-30-100-SWEETS-DIABETES-CHOLESTEROL---VR-VAULT/"],
+ ["Age 27 Prototype VR Vault","vault","https://ragesband1.github.io/December-5-2026-AGE-27-PROTOTYPE---NORMAL-SUGAR-BA-O-HINDI---VR-VAULT/"],
+ ["Limits Kakain Blood Sugar","vault","https://ragesband1.github.io/December-5-2026-LIMITS-KAKAIN-INCREASE-BLOOD-SUGAR-COLLAPSE-IBANG-REASONS/"],
+ ["Health Tracker","data","https://ragesband1.github.io/December-5-2026-Health-Tracker/"],
+ ["Torres Farm Cavite Tour Vault","torres","https://ragesband1.github.io/December-6-2026-Torres-Farm-Resort---Interactive-Cavite-Tour-Vault/"],
+ ["DataSci Health Expert AI","data","https://ragesband1.github.io/December-6-2026-DataSci-Health-Expert-AI-Interactive-Health-Report/"],
+ ["Torres Farm Cavite Tour Vault 2","torres","https://ragesband1.github.io/December-6-2026-Torres-Farm-Resort---Interactive-Cavite-Tour-Vault-2/"],
+ ["Torres Farm Christmas Itinerary Vault","torres","https://ragesband1.github.io/December-6-2026-Torres-Farm-Hotel-Resort---Christmas-Itinerary-Vault/"],
+ ["Cavite Torres Farm Itinerary","torres","https://ragesband1.github.io/December-6-2026-Cavite-Torres-Farm-Itinerary/"],
+ ["Data Science for Health Dashboard","data","https://ragesband1.github.io/December-6-2026-Data-Science-for-Health-Report---Interactive-Dashboard/"],
+ ["Torres Farm 1AM to 12PM Fireworks Itinerary","torres","https://ragesband1.github.io/December-6-2026-TORRES-FARM-ITINERARY---1AM-TO-12PM---NO-SKIPS---VR-FIREWORKS/"],
+ ["Torres Farm Itinerary Cavite Trip","torres","https://ragesband1.github.io/December-6-2026-Torres-Farm-Itinerary-Cavite-Trip/"]
+];
+const CAT_NAMES={vault:"Vault Marks",spark:"Text Spark Games",data:"Data Science For Health",torres:"Torres Farm Itinerary"};
+let voiceOn=true, musicOn=false, filter="all";
+
+/* ---------- Audio: sound effects + music ---------- */
+let ctx;
+function audio(){ if(!ctx) ctx = new (window.AudioContext||window.webkitAudioContext)(); return ctx; }
+function beep(freq=660,dur=.15,type="square",vol=.08){
+  const a=audio(), o=a.createOscillator(), g=a.createGain();
+  o.type=type; o.frequency.value=freq; g.gain.value=vol;
+  g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+dur);
+  o.connect(g).connect(a.destination); o.start(); o.stop(a.currentTime+dur);
+}
+function whoosh(){ beep(200,.3,"sawtooth",.05); setTimeout(()=>beep(900,.25,"sine",.05),120); }
+
+let musicTimer=null, step=0;
+const NOTES=[262,330,392,494,523,392,330,262];
+function toggleMusic(){
+  musicOn=!musicOn;
+  document.getElementById("musicBtn").textContent="🎵 Music: "+(musicOn?"On":"Off");
+  if(musicOn){
+    musicTimer=setInterval(()=>{ beep(NOTES[step%NOTES.length],.35,"triangle",.04); if(step%4===0) beep(131,.5,"sine",.06); step++; },400);
+  } else clearInterval(musicTimer);
+}
+
+/* ---------- AI voices: different "people" per card ---------- */
+function speak(text,i){
+  if(!voiceOn || !("speechSynthesis" in window)) return;
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);
+  const voices=speechSynthesis.getVoices();
+  if(voices.length){
+    const fil=voices.filter(v=>/fil|en/i.test(v.lang));
+    const pool=fil.length?fil:voices;
+    u.voice=pool[i%pool.length];
+  }
+  u.pitch=[0.7,1,1.3,0.85,1.15][i%5];
+  u.rate=[0.95,1.05,0.9,1.1][i%4];
+  u.lang="fil-PH";
+  speechSynthesis.speak(u);
+}
+
+/* ---------- Build cards and table ---------- */
+const grid=document.getElementById("grid"), tbody=document.getElementById("tbody");
+LINKS.forEach(([title,cat,url],i)=>{
+  const card=document.createElement("div");
+  card.className="card"; card.dataset.cat=cat;
+  card.innerHTML=`<span class="num">#${String(i+1).padStart(2,"0")} · ${CAT_NAMES[cat]}</span>
+    <div class="title">${title}</div><span class="hint">I-click para buksan ▶</span>`;
+  card.addEventListener("click",()=>openLink(title,url,i,card));
+  grid.appendChild(card);
+
+  const tr=document.createElement("tr");
+  tr.innerHTML=`<td>${i+1}</td><td>${title}</td><td>${CAT_NAMES[cat]}</td>`;
+  tr.style.cursor="pointer";
+  tr.onclick=()=>openLink(title,url,i,card);
+  tbody.appendChild(tr);
+});
+
+function openLink(title,url,i,card){
+  whoosh();
+  document.querySelectorAll(".card").forEach(c=>c.classList.remove("playing"));
+  card.classList.add("playing");
+  speak(`Binubuksan na ang ${title}. Enjoy!`,i);
+  const v=document.getElementById("viewer");
+  v.style.display="block";
+  document.getElementById("vTitle").textContent=title;
+  document.getElementById("vOpen").href=url;
+  document.getElementById("frame").src=url;
+  v.scrollIntoView({behavior:"smooth"});
+}
+document.getElementById("close").onclick=()=>{
+  document.getElementById("viewer").style.display="none";
+  document.getElementById("frame").src="about:blank";
+  speechSynthesis && speechSynthesis.cancel();
+};
+
+/* ---------- Filters, toggles ---------- */
+document.querySelectorAll(".nav .neon-btn").forEach(b=>b.addEventListener("click",()=>{
+  beep(880,.12,"sine",.07);
+  document.querySelectorAll(".nav .neon-btn").forEach(x=>x.classList.remove("active"));
+  b.classList.add("active");
+  filter=b.dataset.cat;
+  document.querySelectorAll(".card").forEach(c=>{
+    c.style.display=(filter==="all"||c.dataset.cat===filter)?"flex":"none";
+  });
+  speak(b.textContent.trim(),1);
+}));
+document.getElementById("musicBtn").onclick=toggleMusic;
+document.getElementById("voiceBtn").onclick=e=>{
+  voiceOn=!voiceOn;
+  e.target.textContent="🗣️ Voice: "+(voiceOn?"On":"Off");
+};
+document.querySelectorAll(".neon-btn").forEach(b=>b.addEventListener("mouseenter",()=>beep(1200,.05,"sine",.03)));
+
+/* ---------- Starfield (VR feel) ---------- */
+const cv=document.getElementById("stars"), cx=cv.getContext("2d");
+let stars=[];
+function resize(){ cv.width=innerWidth; cv.height=innerHeight; stars=Array.from({length:160},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,z:Math.random()*2+.3})); }
+function draw(){
+  cx.fillStyle="rgba(7,7,15,.4)"; cx.fillRect(0,0,cv.width,cv.height);
+  cx.fillStyle="#0ff";
+  stars.forEach(s=>{
+    s.y+=s.z*.6; if(s.y>cv.height){s.y=0;s.x=Math.random()*cv.width;}
+    cx.fillRect(s.x,s.y,s.z,s.z);
+  });
+  requestAnimationFrame(draw);
+}
+addEventListener("resize",resize); resize(); draw();
+</script>
+</body>
+</html>
